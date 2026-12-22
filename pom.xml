@@ -22,8 +22,8 @@
 		<mybatis-plus.version>3.5.19</mybatis-plus.version>
 		<jackson-2-bom.version>2.23.1</jackson-2-bom.version>
 		<jackson-bom.version>3.3.1</jackson-bom.version>
-		<netty.version>4.2.22.Final</netty.version>
-		<selenium.version>4.55.0</selenium.version></properties>
+		<selenium.version>4.55.0</selenium.version>
+		<netty.version>4.2.22.Final</netty.version></properties>
 	<dependencyManagement>
 		<dependencies>
 			<dependency>
@@ -305,6 +305,12 @@
 			<groupId>com.googlecode.plist</groupId>
 			<artifactId>dd-plist</artifactId>
 			<version>1.32.0</version>
+		</dependency>
+	
+		<dependency>
+			<groupId>com.baomidou</groupId>
+			<artifactId>mybatis-plus-spring</artifactId>
+			<version>3.5.19</version>
 		</dependency>
 	</dependencies>
 
