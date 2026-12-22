@@ -3,7 +3,7 @@ package wo1261931780.testBookMarkAnalysis.service.impl;
 import cn.hutool.core.util.StrUtil;
 import cn.hutool.json.JSONUtil;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import java.io.InputStream;
 import java.net.URI;
 import java.nio.charset.StandardCharsets;

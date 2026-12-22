@@ -10,6 +10,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.test.context.ActiveProfiles;
 import wo1261931780.testBookMarkAnalysis.entity.BookMarks;
 import wo1261931780.testBookMarkAnalysis.entity.BookmarkAnalysis;
 
@@ -20,6 +21,7 @@ import wo1261931780.testBookMarkAnalysis.entity.BookmarkAnalysis;
  * @author liujiajun_junw @Date 2026-01-04 @Description 书签解析服务单元测试
  */
 @SpringBootTest
+@ActiveProfiles("test")
 class BookmarksParserServiceTest {
 
     @Autowired private BookmarksParserService bookmarksParserService;

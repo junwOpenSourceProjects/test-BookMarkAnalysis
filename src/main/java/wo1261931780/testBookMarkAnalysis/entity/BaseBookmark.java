@@ -3,6 +3,8 @@ package wo1261931780.testBookMarkAnalysis.entity;
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableId;
+import tools.jackson.databind.annotation.JsonSerialize;
+import tools.jackson.databind.ser.std.ToStringSerializer;
 import io.swagger.v3.oas.annotations.media.Schema;
 import java.io.Serializable;
 import lombok.AllArgsConstructor;
@@ -25,8 +27,7 @@ public abstract class BaseBookmark implements Serializable {
     /** 主键（雪花ID，后端生成） */
     @TableId(value = "id", type = IdType.ASSIGN_ID)
     @Schema(description = "主键ID（雪花ID）")
-    @com.fasterxml.jackson.databind.annotation.JsonSerialize(
-            using = com.fasterxml.jackson.databind.ser.std.ToStringSerializer.class)
+    @JsonSerialize(using = ToStringSerializer.class)
     private Long id;
 
     /** 链接地址 */
@@ -57,8 +58,7 @@ public abstract class BaseBookmark implements Serializable {
     /** 父级目录ID */
     @TableField(value = "parent_id")
     @Schema(description = "父级目录ID")
-    @com.fasterxml.jackson.databind.annotation.JsonSerialize(
-            using = com.fasterxml.jackson.databind.ser.std.ToStringSerializer.class)
+    @JsonSerialize(using = ToStringSerializer.class)
     private Long parentId;
 
     /** 排序权重 */

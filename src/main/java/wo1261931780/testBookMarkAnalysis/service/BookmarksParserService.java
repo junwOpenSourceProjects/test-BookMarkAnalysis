@@ -1,6 +1,6 @@
 package wo1261931780.testBookMarkAnalysis.service;
 
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.baomidou.mybatisplus.spring.service.IService;
 import java.io.InputStream;
 import java.util.List;
 import org.springframework.web.multipart.MultipartFile;
