@@ -16,10 +16,14 @@
 	<properties>
 		<lombok.version>1.18.48</lombok.version>
     <java.version>25</java.version>
-		<mysql.version>26.10.0</mysql.version>
 		<maven.compiler.source>25</maven.compiler.source>
 		<maven.compiler.target>25</maven.compiler.target>
-	</properties>
+	
+		<mybatis-plus.version>3.5.19</mybatis-plus.version>
+		<jackson-2-bom.version>2.23.1</jackson-2-bom.version>
+		<jackson-bom.version>3.3.1</jackson-bom.version>
+		<netty.version>4.2.22.Final</netty.version>
+		<selenium.version>4.55.0</selenium.version></properties>
 	<dependencyManagement>
 		<dependencies>
 			<dependency>
@@ -62,7 +66,7 @@
 		<dependency>
 			<groupId>org.projectlombok</groupId>
 			<artifactId>lombok</artifactId>
-			<version>1.18.48</version>
+			<version>${lombok.version}</version>
 			<scope>provided</scope>
 		</dependency>
 		<!-- hutool -->
@@ -317,7 +321,7 @@
 						<path>
 							<groupId>org.projectlombok</groupId>
 							<artifactId>lombok</artifactId>
-							<version>1.18.48</version>
+							<version>${lombok.version}</version>
 						</path>
 					</annotationProcessorPaths>
 				</configuration>
@@ -346,13 +350,15 @@
 				<version>3.7.0</version>
 				<executions>
 					<execution>
-						<id>enforce-dependency-convergence</id>
+						<id>check-dependency-convergence</id>
+						<phase>validate</phase>
 						<goals>
 							<goal>enforce</goal>
 						</goals>
 						<configuration>
 							<rules>
-								<dependencyConvergence/>
+								<dependencyConvergence />
+								<requireUpperBoundDeps />
 							</rules>
 						</configuration>
 					</execution>
