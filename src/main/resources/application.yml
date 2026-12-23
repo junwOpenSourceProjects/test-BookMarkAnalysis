@@ -31,7 +31,7 @@ management:
 # 书签解析配置
 bookmark:
   # 输入文件路径（支持classpath:前缀或绝对路径）
-  input-path: ${BOOKMARK_INPUT_PATH:classpath:wo1261931780/testBookMarkAnalysis/bookmarks/bookmarks.html}
+  input-path: ${BOOKMARK_INPUT_PATH:classpath:wo1261931780/testBookMarkAnalysis/bookmarks/sample-bookmarks.html}
   # 输出文件路径
   output-path: ${BOOKMARK_OUTPUT_PATH:${user.home}/bookmark-output/result.txt}
   # AI 配置（默认使用 VoltAPI，OpenAI Chat Completions 协议）

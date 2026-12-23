@@ -62,3 +62,10 @@ build/
 # Log files
 *.log
 logs/
+
+# 个人书签数据（不入库）
+src/main/java/wo1261931780/testBookMarkAnalysis/bookmarks/bookmarks.html
+src/main/java/wo1261931780/testBookMarkAnalysis/bookmarks/bookmarks_2023_12_3.html
+src/main/java/wo1261931780/testBookMarkAnalysis/bookmarks/demo.html
+src/main/java/wo1261931780/testBookMarkAnalysis/bookmarks/result.txt
+src/main/java/wo1261931780/testBookMarkAnalysis/bookmarks/导入后文件.html

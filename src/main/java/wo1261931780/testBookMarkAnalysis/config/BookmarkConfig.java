@@ -16,7 +16,7 @@ public class BookmarkConfig {
 
     /** 输入文件路径（支持classpath:前缀或绝对路径） */
     private String inputPath =
-            "classpath:wo1261931780/testBookMarkAnalysis/bookmarks/bookmarks.html";
+            "classpath:wo1261931780/testBookMarkAnalysis/bookmarks/sample-bookmarks.html";
 
     /** 输出文件路径 */
     private String outputPath = "${user.home}/bookmark-output/result.txt";
