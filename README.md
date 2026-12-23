@@ -1,6 +1,6 @@
 # 📚 BookMarkAnalysis - 浏览器书签解析系统
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.13-brightgreen.svg)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2.1-brightgreen.svg)
 ![MyBatis-Plus](https://img.shields.io/badge/MyBatis--Plus-3.5.9-blue.svg)
 ![License](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)
 
@@ -26,7 +26,7 @@ graph TB
         PlistParser[Plist解析器 dd-plist]
     end
 
-    subgraph Service[服务层 Spring Boot 3.4.13]
+    subgraph Service[服务层 Spring Boot 4.2.1]
         UploadService[文件上传服务]
         ParseService[解析服务]
         AnalysisService[统计分析服务]
